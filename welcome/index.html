@@ -117,8 +117,9 @@
   .lang-opt:active { transform: scale(0.96); }
   .lang-opt.active { background: var(--terracotta); border-color: var(--terracotta); color: #ffffff; font-weight: 800; }
   @media (max-width: 560px) { .lang-bar-label span { display: none; } }
-  @media (max-width: 480px) { .lang-opt { padding: 6px 9px; font-size: 12px; } }
-  @media (max-width: 380px) { .lang-opt { padding: 6px 7px; font-size: 11.5px; } }
+  @media (max-width: 480px) { .lang-opt { padding: 6px 8px; font-size: 12px; } .lang-pills { gap: 3px; row-gap: 4px; } }
+  @media (max-width: 400px) { .lang-bar-label { display: none; } }
+  @media (max-width: 340px) { .lang-opt { padding: 5px 6px; font-size: 11px; } }
 
   /* ===== Main / Views ===== */
   .app-main { max-width: 920px; margin: 0 auto; padding: 14px 12px 0; }
