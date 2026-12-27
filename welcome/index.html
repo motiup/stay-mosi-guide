@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-lang="ko" data-wide>
+<html lang="en" data-lang="en" data-wide>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -97,29 +97,22 @@
   .brand-wordmark { font-size: 11.5px; font-weight: 700; letter-spacing: 0.24em; color: var(--text); opacity: 0.62; line-height: 1; }
   @media (min-width: 680px) { .brand-wordmark { font-size: 12.5px; } }
   .lang-bar {
-    display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; row-gap: 6px;
-    margin: 0 0 12px; padding: 6px 8px;
-    background: var(--terracotta-soft); border: 1.5px solid var(--terracotta-border); border-radius: 16px;
-    box-shadow: var(--shadow);
+    display: flex; align-items: center; justify-content: center;
+    margin: 2px 0 14px; padding: 0;
   }
-  .lang-bar-label {
-    display: inline-flex; align-items: center; gap: 5px; padding-left: 6px;
-    font-size: 12px; font-weight: 800; color: var(--terracotta); flex-shrink: 0;
-  }
-  .lang-bar-label svg { width: 15px; height: 15px; color: var(--terracotta); }
-  .lang-pills { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; row-gap: 4px; flex: 1; justify-content: flex-end; min-width: 0; }
+  .lang-pills { display: flex; align-items: center; justify-content: center; flex-wrap: nowrap; gap: 8px; min-width: 0; max-width: 100%; }
   .lang-opt {
-    border: 1px solid var(--terracotta-border); background: var(--surface); color: var(--terracotta);
-    padding: 7px 11px; border-radius: 11px; font-size: 12.5px; font-weight: 700;
-    cursor: pointer; white-space: nowrap; -webkit-tap-highlight-color: transparent;
+    border: 1px solid var(--border); background: var(--surface); color: var(--text);
+    padding: 9px 17px; border-radius: 999px; font-size: 14px; font-weight: 700; line-height: 1.2;
+    cursor: pointer; white-space: nowrap; flex-shrink: 0; -webkit-tap-highlight-color: transparent;
     transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   }
   .lang-opt:active { transform: scale(0.96); }
   .lang-opt.active { background: var(--terracotta); border-color: var(--terracotta); color: #ffffff; font-weight: 800; }
-  @media (max-width: 560px) { .lang-bar-label span { display: none; } }
-  @media (max-width: 480px) { .lang-opt { padding: 6px 8px; font-size: 12px; } .lang-pills { gap: 3px; row-gap: 4px; } }
-  @media (max-width: 400px) { .lang-bar-label { display: none; } }
-  @media (max-width: 340px) { .lang-opt { padding: 5px 6px; font-size: 11px; } }
+  @media (max-width: 560px) { .lang-opt { padding: 8px 13px; font-size: 13px; } .lang-pills { gap: 6px; } }
+  @media (max-width: 420px) { .lang-opt { padding: 7px 10px; font-size: 12px; } .lang-pills { gap: 5px; } }
+  @media (max-width: 374px) { .lang-opt { padding: 6px 8px; font-size: 11.5px; } .lang-pills { gap: 4px; } }
+  @media (max-width: 340px) { .lang-opt { padding: 5px 6px; font-size: 11px; } .lang-pills { gap: 3px; } }
 
   /* ===== Main / Views ===== */
   .app-main { max-width: 920px; margin: 0 auto; padding: 14px 12px 0; }
@@ -531,16 +524,12 @@
 
 <main class="app-main">
   <div class="lang-bar" id="lang-bar" role="group" aria-label="Language">
-    <div class="lang-bar-label">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-      <span>언어 · Language</span>
-    </div>
     <div class="lang-pills">
-      <button class="lang-opt active" data-lang="ko" type="button">한국어</button>
-      <button class="lang-opt" data-lang="en" type="button">English</button>
-      <button class="lang-opt" data-lang="ja" type="button">日本語</button>
-      <button class="lang-opt" data-lang="zh-tw" type="button">繁體中文</button>
+      <button class="lang-opt active" data-lang="en" type="button">English</button>
+      <button class="lang-opt" data-lang="ko" type="button">한국어</button>
       <button class="lang-opt" data-lang="zh-cn" type="button">简体中文</button>
+      <button class="lang-opt" data-lang="zh-tw" type="button">繁體中文</button>
+      <button class="lang-opt" data-lang="ja" type="button">日本語</button>
     </div>
   </div>
   <nav class="top-tabs" aria-label="Quick Navigation">
@@ -1794,7 +1783,7 @@ const places = [
   }
 ];
 
-var LANGS = ["ko", "en", "ja", "zh-tw", "zh-cn"];
+var LANGS = ["en", "ko", "zh-cn", "zh-tw", "ja"];
 var TOP_IDS = ["directions", "checkin", "luggage", "wifi", "checkout", "transport"];
 var ALL_TOPIC_IDS = ["directions", "checkin", "luggage", "wifi", "checkout", "transport", "address", "lock", "rules", "recycling", "rooms", "common", "appliances", "contact"];
 var SECTION_FOR_TOPIC = {
@@ -3557,7 +3546,7 @@ var i18n = {
   }
 };
 
-var state = { lang: "ko", view: "home", cat: "all", query: "" };
+var state = { lang: "en", view: "home", cat: "all", query: "" };
 var toastTimer = null;
 
 function esc(s) {
@@ -4095,6 +4084,7 @@ function setLang(l) {
   if (!i18n[l]) return;
   state.lang = l;
   try { sessionStorage.setItem("mosi_lang", l); } catch (err) {}
+  try { localStorage.setItem("mosi_lang", l); } catch (err2) {}
   closeModal();
   document.documentElement.setAttribute("data-lang", l);
   renderAll();
@@ -4311,21 +4301,18 @@ $("search-form").addEventListener("submit", function (e) {
 /* ---------- Init ---------- */
 
 (function init() {
+  // First load: English by default (no browser-language auto-detect).
+  // A manual pick is remembered in sessionStorage + localStorage.
+  var savedLang = null;
+  try { savedLang = sessionStorage.getItem("mosi_lang"); } catch (err) {}
+  if (!savedLang) { try { savedLang = localStorage.getItem("mosi_lang"); } catch (err2) {} }
+  if (savedLang === "zh") savedLang = "zh-tw";
+  if (savedLang && i18n[savedLang]) state.lang = savedLang;
+  else state.lang = "en";
   try {
-    var savedLang = sessionStorage.getItem("mosi_lang");
-    if (savedLang === "zh") savedLang = "zh-tw";
-    if (savedLang && i18n[savedLang]) {
-      state.lang = savedLang;
-    } else {
-      var nl = (navigator.language || "ko").toLowerCase();
-      if (nl.indexOf("zh") === 0) state.lang = /(cn|sg|hans|my)/.test(nl) ? "zh-cn" : "zh-tw";
-      else if (nl.indexOf("ja") === 0) state.lang = "ja";
-      else if (nl.indexOf("en") === 0) state.lang = "en";
-      else state.lang = "ko";
-    }
     var savedView = sessionStorage.getItem("mosi_view");
     if (savedView && VIEW_ORDER.indexOf(savedView) !== -1) state.view = savedView;
-  } catch (err) {}
+  } catch (err3) {}
   renderAll();
 })();
 </script>

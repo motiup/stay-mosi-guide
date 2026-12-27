@@ -1,7 +1,7 @@
 # 스테이 모시 웰컴 가이드 (Stay Mosi Welcome Guide)
 
 부산 중구 **스테이 모시** 투숙객에게 보내는 웰컴 가이드 웹페이지입니다.
-한국어 · English · 日本語 · 繁體中文(zh-tw) · 简体中文(zh-cn) 5개 언어를 지원합니다.
+English(기본) · 한국어 · 简体中文(zh-cn) · 繁體中文(zh-tw) · 日本語 5개 언어를 지원합니다. (첫 화면 기본 언어는 영어)
 
 - **가이드 주소 (손님에게 보내는 주소)**: https://mysuee.github.io/stay-mosi-guide/welcome/
 - **저장소 주소**: https://github.com/mysuee/stay-mosi-guide
