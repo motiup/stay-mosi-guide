@@ -1,7 +1,7 @@
 # 스테이 모시 웰컴 가이드 (Stay Mosi Welcome Guide)
 
 부산 중구 **스테이 모시** 투숙객에게 보내는 웰컴 가이드 웹페이지입니다.
-한국어 · English · 日本語 · 繁體中文 4개 언어를 지원합니다.
+한국어 · English · 日本語 · 繁體中文(zh-tw) · 简体中文(zh-cn) 5개 언어를 지원합니다.
 
 - **가이드 주소 (손님에게 보내는 주소)**: https://mysuee.github.io/stay-mosi-guide/welcome/
 - **저장소 주소**: https://github.com/mysuee/stay-mosi-guide
@@ -73,7 +73,7 @@ goatcounter.com 에서 가입 → 사이트 만들기에서 정한 코드(주소
 | `copy_address` | **주소 복사** 버튼 | `source` |
 | `copy_wifi` | **와이파이 비밀번호 복사** 버튼 | `source` |
 | `copy_email` | **이메일 복사** 버튼 | `source` |
-| `lang_change` | 언어를 바꿨을 때 | `to`(바꾼 언어 `ko`/`en`/`ja`/`zh`), `from_lang`(이전 언어) |
+| `lang_change` | 언어를 바꿨을 때 | `to`(바꾼 언어 `ko`/`en`/`ja`/`zh-tw`/`zh-cn`), `from_lang`(이전 언어) |
 | `filter_click` | 로컬 추천 필터를 눌렀을 때 | `filter`(`all`/`cafe`/`food`/`night`/`conv`/`rain`), `category` |
 | `tel_click` | 호스트 **전화하기** 버튼 | `source` |
 
