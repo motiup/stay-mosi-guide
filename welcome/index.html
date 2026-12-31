@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#f6f3ec">
-<title>스테이 모시 웰컴 가이드</title>
+<title>Stay Mosi Welcome Guide</title>
 <style>
   :root {
     --bg: #f6f3ec;
@@ -913,7 +913,7 @@
         <div class="place-top">
           <div>
             <span class="cat-badge"><span class="i18n" data-l="ko">카페</span><span class="i18n" data-l="en">Cafes</span><span class="i18n" data-l="ja">カフェ</span><span class="i18n" data-l="zh-tw">咖啡甜點</span><span class="i18n" data-l="zh-cn">咖啡甜点</span></span>
-            <h3 class="place-name"><span class="i18n" data-l="ko">연경재</span><span class="i18n" data-l="en">Yeongyeong-Jae</span><span class="i18n" data-l="ja">延慶斎（ヨンギョンジェ）</span><span class="i18n" data-l="zh-tw">延慶齋 (연경재)</span><span class="i18n" data-l="zh-cn">延庆斋 (연경재)</span></h3>
+            <h3 class="place-name"><span class="i18n" data-l="ko">연경재</span><span class="i18n" data-l="en">Yeongyeong-Jae</span><span class="i18n" data-l="ja">延慶斎（ヨンギョンジェ）</span><span class="i18n" data-l="zh-tw">延慶齋</span><span class="i18n" data-l="zh-cn">延庆斋</span></h3>
           </div>
           <span class="walk-badge"><span class="i18n" data-l="ko">도보 3분</span><span class="i18n" data-l="en">3 min walk</span><span class="i18n" data-l="ja">徒歩3分</span><span class="i18n" data-l="zh-tw">步行 3 分鐘</span><span class="i18n" data-l="zh-cn">步行 3 分钟</span></span>
         </div>
@@ -1541,7 +1541,7 @@ const places = [
   {
     cat: "cafe",
     walk: { ko: "도보 3분", en: "3 min walk", ja: "徒歩3分", "zh-tw": "步行 3 分鐘", "zh-cn": "步行 3 分钟" },
-    name: { ko: "연경재", en: "Yeongyeong-Jae", ja: "延慶斎（ヨンギョンジェ）", "zh-tw": "延慶齋 (연경재)", "zh-cn": "延庆斋 (연경재)" },
+    name: { ko: "연경재", en: "Yeongyeong-Jae", ja: "延慶斎（ヨンギョンジェ）", "zh-tw": "延慶齋", "zh-cn": "延庆斋" },
     desc: {
       ko: "오전 8시 반부터 여는 고즈넉한 한옥 무드 카페. 체크아웃 전 모닝 커피 추천.",
       en: "Calm hanok-mood cafe opening at 8:30 AM — ideal for a quiet coffee before check-out.",
@@ -1834,6 +1834,7 @@ var i18n = {
   ko: {
     htmlLang: "ko",
     langCode: "KO·EN",
+    docTitle: "스테이 모시 웰컴 가이드",
     menu: "메뉴 열기",
     langLabel: "언어 선택",
     close: "닫기",
@@ -2177,6 +2178,7 @@ var i18n = {
   en: {
     htmlLang: "en",
     langCode: "EN",
+    docTitle: "Stay Mosi Welcome Guide",
     menu: "Open menu",
     langLabel: "Select language",
     close: "Close",
@@ -2520,6 +2522,7 @@ var i18n = {
   ja: {
     htmlLang: "ja",
     langCode: "JA",
+    docTitle: "ステイ・モシ ウェルカムガイド",
     menu: "メニューを開く",
     langLabel: "言語を選択",
     close: "閉じる",
@@ -2863,6 +2866,7 @@ var i18n = {
   "zh-tw": {
     htmlLang: "zh-Hant",
     langCode: "繁中",
+    docTitle: "Stay Mosi 歡迎指南",
     menu: "開啟選單",
     langLabel: "選擇語言",
     close: "關閉",
@@ -3205,6 +3209,7 @@ var i18n = {
   "zh-cn": {
     htmlLang: "zh-Hans",
     langCode: "简中",
+    docTitle: "Stay Mosi 欢迎指南",
     menu: "打开菜单",
     langLabel: "选择语言",
     close: "关闭",
@@ -3598,6 +3603,7 @@ function renderChrome() {
   document.documentElement.lang = t.htmlLang;
   document.documentElement.setAttribute("data-lang", state.lang);
   if ($("lang-code")) $("lang-code").textContent = t.langCode;
+  if (t.docTitle) document.title = t.docTitle;
   var opts = document.querySelectorAll(".lang-opt");
   for (var i = 0; i < opts.length; i++) opts[i].classList.toggle("active", opts[i].getAttribute("data-lang") === state.lang);
   $("btn-menu").setAttribute("aria-label", t.menu);
