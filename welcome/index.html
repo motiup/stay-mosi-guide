@@ -1864,7 +1864,7 @@ var i18n = {
     topics: {
       directions: { title: "찾아오는 길", sub: "중앙역 3번 출구 · 도보 30초", kw: "오시는 길 오시는길 길찾기 위치 지도 중앙역 3번 출구 주소 여행박사 오렌지 건물 1층 출입 에스원" },
       checkin: { title: "체크인", sub: "16:00부터 · 에스원·도어락", kw: "체크인 입실 16:00 셀프 도어락 에스원 출입문 아이디 비밀번호 출입 카드 카드키 분실 20:00 저녁 잠금 CARD" },
-      luggage: { title: "짐 보관", sub: "체크인 전·후 9층 내부 보관", kw: "짐 보관 짐보관 캐리어 수하물 9층 내부 보관 호스트" },
+      luggage: { title: "짐 보관", sub: "호스트와 사전 합의 시 9층 내부 보관", kw: "짐 보관 짐보관 캐리어 수하물 9층 내부 보관 호스트" },
       wifi: { title: "와이파이", sub: "U+Net8E7C_5G · QR 연결", kw: "와이파이 wifi 와이파이 비밀번호 비번 인터넷 qr" },
       checkout: { title: "체크아웃", sub: "11:00까지 · 분리수거 안내", kw: "체크아웃 퇴실 11:00 정리 분리수거" },
       transport: { title: "교통편", sub: "김해공항 · 부산역 오시는 길", kw: "교통 공항 김해공항 부산역 ktx srt 택시 지하철 경전철" },
@@ -2081,15 +2081,15 @@ var i18n = {
       },
       luggage: {
         title: "짐 보관", badge: "9층 내부 보관",
-        lead: "체크인 전·체크아웃 후 짐은 9층 내부에 보관해 드립니다. 짐 보관은 반드시 사전에 미리 메시지로 말씀해 주셔야 이용할 수 있어요.",
+        lead: "체크인 전·체크아웃 후 짐은 9층 내부에 보관해 드립니다. 짐 보관은 반드시 사전에 메시지로 문의해 주시고, 호스트와 합의된 경우에만 이용할 수 있어요.",
         rows: [
           { t: "보관 위치", d: "9층 스테이 모시 내부" },
           { t: "이용 시간", d: "체크인 전 · 체크아웃 후 (당일)" },
-          { t: "이용 방법", d: "짐 보관은 반드시 사전에 미리 메시지로 말씀해 주셔야 이용 가능합니다. 미리 연락 주신 경우에만 보관해 드립니다." },
+          { t: "이용 방법", d: "짐 보관은 반드시 사전에 메시지로 문의해 주세요. 호스트와 사전에 합의된 경우에만 보관해 드립니다." },
           { t: "객실 내 캐리어 보관", d: "침대 프레임 아래 수납 공간에 캐리어를 쏙 넣어 보관할 수 있어요." }
         ],
         photo: { src: "luggage-underbed.jpg", cap: "침대 아래 수납 공간에 캐리어 보관 가능" },
-        note: "🧳 체크인 전·체크아웃 후 짐 보관은 반드시 사전에 미리 메시지로 말씀해 주세요."
+        note: "🧳 체크인 전·체크아웃 후 짐 보관은 호스트와 사전에 합의된 경우에만 가능합니다. 사전에 메시지로 문의해 주세요."
       },
       checkout: {
         title: "체크아웃", badge: "11:00까지",
@@ -2099,7 +2099,7 @@ var i18n = {
           { t: "분리수거 후 현관 앞에 모아 두기", d: "음식물·일반·재활용 쓰레기를 분리해 한곳에 모아 현관 앞에 두시면 정리해 드립니다." },
           { t: "문을 닫고 퇴실", d: "별도 키 반납 없이 문을 닫고 나가시면 됩니다." }
         ],
-        note: "체크아웃 후에도 9층 내부에 짐을 맡기실 수 있어요. 체크아웃 후 짐 보관이 필요하시면 반드시 사전에 미리 메시지로 말씀해 주세요."
+        note: "체크아웃 후에도 9층 내부에 짐을 맡기실 수 있어요. 체크아웃 후 짐 보관이 필요하시면 반드시 사전에 메시지로 문의해 주시고, 호스트와 합의된 경우에만 이용할 수 있어요."
       },
       rules: {
         title: "숙소 이용 규칙", badge: "꼭 지켜 주세요",
@@ -2208,7 +2208,7 @@ var i18n = {
     topics: {
       directions: { title: "Getting Here", sub: "Jungang Stn Exit 3 · 30 sec walk", kw: "directions how to get here location map jungang station exit 3 address orange building 1f entrance secom" },
       checkin: { title: "Check-in", sub: "From 16:00 · SECOM & door lock", kw: "check in checkin 16:00 door lock self secom id pin entry card key card lost 8pm 20:00 card reader" },
-      luggage: { title: "Luggage Storage", sub: "Kept on 9F before & after your stay", kw: "luggage storage suitcase bags 9f host" },
+      luggage: { title: "Luggage Storage", sub: "Kept on 9F with prior host agreement", kw: "luggage storage suitcase bags 9f host" },
       wifi: { title: "Wi-Fi", sub: "U+Net8E7C_5G · QR connect", kw: "wifi wi-fi internet password qr" },
       checkout: { title: "Check-out", sub: "By 11:00 · Recycling guide", kw: "check out checkout 11:00 leave" },
       transport: { title: "Transit", sub: "From Gimhae Airport & Busan Stn", kw: "transport transit airport gimhae busan station ktx srt taxi subway light rail" },
@@ -2425,15 +2425,15 @@ var i18n = {
       },
       luggage: {
         title: "Luggage Storage", badge: "Kept on 9F",
-        lead: "Before check-in and after check-out we keep your luggage inside 9F. Luggage storage is available only if you message us in advance.",
+        lead: "Before check-in and after check-out we keep your luggage inside 9F. Luggage storage is available only with prior agreement from the host — please message us in advance.",
         rows: [
           { t: "Where", d: "Inside 9F, Stay Mosi" },
           { t: "When", d: "Before check-in / after check-out (same day)" },
-          { t: "How", d: "You must message us in advance. We can store it only when you have told us beforehand." },
+          { t: "How", d: "You must message us in advance. Luggage storage is available only once agreed with the host beforehand." },
           { t: "In-room suitcase storage", d: "You can slide your suitcase neatly into the storage space under the bed frame." }
         ],
         photo: { src: "luggage-underbed.jpg", cap: "Suitcases fit neatly under the bed frame" },
-        note: "🧳 Luggage storage before check-in or after check-out is available only if you message us in advance — please let us know beforehand."
+        note: "🧳 Luggage storage before check-in or after check-out is available only with prior agreement from the host — please message us in advance."
       },
       checkout: {
         title: "Check-out", badge: "By 11:00",
@@ -2443,7 +2443,7 @@ var i18n = {
           { t: "Sort trash and leave it by the door", d: "Separate food waste, recyclables and general trash, put them together, and leave them in front of the entrance door." },
           { t: "Close the door and go", d: "No key return needed. Just close the door behind you." }
         ],
-        note: "After check-out you can still leave your luggage with us inside 9F — please message us in advance if you need it."
+        note: "After check-out you can still leave your luggage with us inside 9F — please message us in advance; it is available only with prior agreement from the host."
       },
       rules: {
         title: "House Rules", badge: "Please follow",
@@ -2552,7 +2552,7 @@ var i18n = {
     topics: {
       directions: { title: "アクセス", sub: "中央駅3番出口・徒歩30秒", kw: "アクセス 道順 場所 地図 中央駅 3番出口 住所 オレンジ 旅行博士 1階出入口 エスウォン" },
       checkin: { title: "チェックイン", sub: "16:00から・エスウォン・ドアロック", kw: "チェックイン 16:00 ドアロック 入室 エスウォン ID 暗証番号 入館カード カードキー 紛失 20:00 夜 施錠" },
-      luggage: { title: "荷物預かり", sub: "チェックイン前後 9階でお預かり", kw: "荷物 預かり キャリー スーツケース 9階 ホスト" },
+      luggage: { title: "荷物預かり", sub: "ホストと事前合意のうえ 9階でお預かり", kw: "荷物 預かり キャリー スーツケース 9階 ホスト" },
       wifi: { title: "Wi-Fi", sub: "U+Net8E7C_5G・QR接続", kw: "ワイファイ wifi パスワード 暗証番号 インターネット qr" },
       checkout: { title: "チェックアウト", sub: "11:00まで・ゴミ分別案内", kw: "チェックアウト 11:00 退室 ゴミ 分別" },
       transport: { title: "交通アクセス", sub: "金海空港・釜山駅からのアクセス", kw: "交通 空港 金海空港 釜山駅 ktx srt タクシー 地下鉄 軽電鉄" },
@@ -2769,15 +2769,15 @@ var i18n = {
       },
       luggage: {
         title: "荷物預かり", badge: "9階でお預かり",
-        lead: "チェックイン前・チェックアウト後のお荷物は、9階の館内でお預かりします。お荷物預かりは必ず事前にメッセージでお知らせください。",
+        lead: "チェックイン前・チェックアウト後のお荷物は、9階の館内でお預かりします。お荷物預かりは、事前にホストと合意された場合のみご利用いただけます。",
         rows: [
           { t: "場所", d: "9階 ステイ・モシ館内" },
           { t: "時間", d: "チェックイン前・チェックアウト後（当日）" },
-          { t: "利用方法", d: "お荷物預かりは必ず事前にメッセージでお知らせください。事前にご連絡いただいた場合のみお預かりできます。" },
+          { t: "利用方法", d: "お荷物預かりは必ず事前にメッセージでご連絡ください。ホストと事前に合意された場合のみお預かりできます。" },
           { t: "客室内の収納", d: "ベッドフレーム下のスペースにスーツケースを入れて収納できます。" }
         ],
         photo: { src: "luggage-underbed.jpg", cap: "ベッド下のスペースにスーツケースを収納可能" },
-        note: "🧳 チェックイン前・チェックアウト後のお荷物預かりは、必ず事前にメッセージでお知らせください。"
+        note: "🧳 チェックイン前・チェックアウト後のお荷物預かりは、事前にホストと合意された場合のみご利用いただけます。必ず事前にメッセージでご連絡ください。"
       },
       checkout: {
         title: "チェックアウト", badge: "11:00まで",
@@ -2787,7 +2787,7 @@ var i18n = {
           { t: "ゴミを分別して玄関前にまとめる", d: "生ゴミ・一般ゴミ・資源ゴミを分別し、一か所にまとめて玄関前に置いておくとこちらで回収します。" },
           { t: "ドアを閉めてチェックアウト", d: "鍵の返却は不要です。ドアを閉めてお出かけください。" }
         ],
-        note: "チェックアウト後も9階の館内でお荷物をお預かりできます。チェックアウト後の預かりをご希望の際は、必ず事前にメッセージでお知らせください。"
+        note: "チェックアウト後も9階の館内でお荷物をお預かりできます。チェックアウト後の預かりをご希望の際は、必ず事前にメッセージでご連絡いただき、ホストと合意された場合のみご利用いただけます。"
       },
       rules: {
         title: "ハウスルール", badge: "ご協力をお願いします",
@@ -2896,7 +2896,7 @@ var i18n = {
     topics: {
       directions: { title: "如何抵達", sub: "中央站3號出口・步行30秒", kw: "交通 怎麼去 路線 位置 地圖 中央站 3號出口 地址 橘色建築 旅行博士 1樓大門 門禁" },
       checkin: { title: "入住", sub: "16:00 起・門禁・門鎖", kw: "入住 報到 16:00 門鎖 自助 門禁 ID 密碼 出入卡 房卡 遺失 20:00 晚上 上鎖" },
-      luggage: { title: "行李寄放", sub: "入住前後 9 樓館內寄放", kw: "行李 寄放 寄存 行李箱 9樓 房東" },
+      luggage: { title: "行李寄放", sub: "房東事先同意後 9 樓館內寄放", kw: "行李 寄放 寄存 行李箱 9樓 房東" },
       wifi: { title: "Wi-Fi", sub: "U+Net8E7C_5G・QR 連線", kw: "無線網路 wifi 密碼 網路 qr" },
       checkout: { title: "退房", sub: "11:00 前・垃圾分類說明", kw: "退房 退宿 11:00 垃圾 分類" },
       transport: { title: "交通方式", sub: "金海機場・釜山站交通", kw: "交通 機場 金海機場 釜山站 ktx srt 計程車 地鐵 輕軌" },
@@ -3113,15 +3113,15 @@ var i18n = {
       },
       luggage: {
         title: "行李寄放", badge: "9 樓館內寄放",
-        lead: "入住前與退房後的行李，我們會寄放在 9 樓館內。行李寄放請務必事先以訊息告訴我們。",
+        lead: "入住前與退房後的行李，我們會寄放在 9 樓館內。行李寄放需事先以訊息聯繫，並經房東確認同意後才可提供。",
         rows: [
           { t: "位置", d: "9 樓 Stay Mosi 館內" },
           { t: "時間", d: "入住前・退房後（當日）" },
-          { t: "使用方式", d: "請務必事先以訊息告知，我們僅於事先收到訊息時提供寄放。" },
+          { t: "使用方式", d: "請務必事先以訊息聯繫，經房東確認同意後才可寄放。" },
           { t: "房內行李收納", d: "床架下方設有收納空間，可將行李箱整齊推入放置。" }
         ],
         photo: { src: "luggage-underbed.jpg", cap: "床架下方可整齊收納行李箱" },
-        note: "🧳 入住前・退房後的行李寄放，請務必事先以訊息告訴我們。"
+        note: "🧳 入住前・退房後的行李寄放，需事先與房東聯繫並經確認同意後才可提供，請務必提前以訊息告知。"
       },
       checkout: {
         title: "退房", badge: "11:00 前",
@@ -3131,7 +3131,7 @@ var i18n = {
           { t: "垃圾分類後集中放在玄關前", d: "請將廚餘、一般垃圾與可回收物分類，集中放在玄關前，我們會為您清理。" },
           { t: "關門離開", d: "無須歸還鑰匙，關上門離開即可。" }
         ],
-        note: "退房後仍可將行李寄放在 9 樓館內。退房後若需寄放行李，請務必事先以訊息告訴我們。"
+        note: "退房後仍可將行李寄放在 9 樓館內。退房後若需寄放行李，請務必事先以訊息聯繫，並經房東同意後才可寄放。"
       },
       rules: {
         title: "入住守則", badge: "請共同遵守",
@@ -3239,7 +3239,7 @@ var i18n = {
     topics: {
       directions: { title: "如何抵达", sub: "中央站3号出口·步行30秒", kw: "交通 怎么去 路线 位置 地图 中央站 3号出口 地址 橙色建筑 旅行博士 1楼大门 门禁" },
       checkin: { title: "入住", sub: "16:00 起·门禁·门锁", kw: "入住 报到 16:00 门锁 自助 门禁 ID 密码 门禁卡 房卡 遗失 20:00 晚上 上锁" },
-      luggage: { title: "行李寄存", sub: "入住前后 9 楼馆内寄存", kw: "行李 寄存 寄存 行李箱 9楼 房东" },
+      luggage: { title: "行李寄存", sub: "房东事先同意后 9 楼馆内寄存", kw: "行李 寄存 寄存 行李箱 9楼 房东" },
       wifi: { title: "Wi-Fi", sub: "U+Net8E7C_5G·QR 连接", kw: "无线网络 wifi 密码 网络 qr" },
       checkout: { title: "退房", sub: "11:00 前·垃圾分类说明", kw: "退房 退宿 11:00 垃圾 分类" },
       transport: { title: "交通方式", sub: "金海机场·釜山站交通", kw: "交通 机场 金海机场 釜山站 ktx srt 出租车 地铁 轻轨" },
@@ -3456,15 +3456,15 @@ var i18n = {
       },
       luggage: {
         title: "行李寄存", badge: "9 楼馆内寄存",
-        lead: "入住前与退房后的行李，我们会寄存在 9 楼馆内。行李寄存请务必事先以消息告诉我们。",
+        lead: "入住前与退房后的行李，我们会寄存在 9 楼馆内。行李寄存需事先通过消息联系，并与房东协商确认同意后方可提供。",
         rows: [
           { t: "位置", d: "9 楼 Stay Mosi 馆内" },
           { t: "时间", d: "入住前·退房后（当日）" },
-          { t: "使用方式", d: "请务必事先以消息告知，我们仅在事先收到消息时提供寄存。" },
+          { t: "使用方式", d: "请务必事先通过消息联系，并与房东协商确认同意后方可提供寄存。" },
           { t: "房内行李收纳", d: "床架下方设有收纳空间，可将行李箱整齐推入放置。" }
         ],
         photo: { src: "luggage-underbed.jpg", cap: "床架下方可整齐收纳行李箱" },
-        note: "🧳 入住前·退房后的行李寄存，请务必事先以消息告诉我们。"
+        note: "🧳 入住前·退房后的行李寄存，需事先与房东联系并协商确认同意后方可提供，请务必提前通过消息告知。"
       },
       checkout: {
         title: "退房", badge: "11:00 前",
@@ -3474,7 +3474,7 @@ var i18n = {
           { t: "垃圾分类后集中放在玄关前", d: "请将厨余、其他垃圾与可回收物分开，集中放在玄关前，我们会为您清理。" },
           { t: "关门离开", d: "无须归还钥匙，关上门离开即可。" }
         ],
-        note: "退房后仍可将行李寄存在 9 楼馆内。退房后若需寄存行李，请务必事先以消息告诉我们。"
+        note: "退房后仍可将行李寄存在 9 楼馆内。退房后若需寄存行李，请务必事先通过消息联系，并与房东协商确认同意后方可寄存。"
       },
       rules: {
         title: "入住须知", badge: "请共同遵守",
